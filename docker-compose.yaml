@@ -1,0 +1,24 @@
+version: "3.9"
+
+services:
+  backend:
+    build: ./backend
+    container_name: crm-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app
+      - sqlite_data:/app/data  # store SQLite db persistently
+    environment:
+      - DATABASE_URL=sqlite:///./data/app.db
+
+  frontend:
+    build: ./frontend
+    container_name: crm-frontend
+    ports:
+      - "5173:80"   # nginx serves frontend on localhost:5173
+    depends_on:
+      - backend
+
+volumes:
+  sqlite_data:

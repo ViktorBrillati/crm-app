@@ -1,0 +1,26 @@
+# Node modules & caches
+node_modules/
+npm-debug.log
+yarn-error.log
+.pnpm-debug.log
+.cache/
+.npm/
+
+# Build output (we build inside container)
+dist/
+build/
+
+# Environment files (secrets)
+.env
+.env.*
+
+# Git / VCS
+.git
+.gitignore
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

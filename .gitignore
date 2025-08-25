@@ -1,0 +1,66 @@
+# -----------------
+# Python / Backend
+# -----------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# FastAPI specific
+backend/app.db
+
+# -----------------
+# Node / Frontend
+# -----------------
+node_modules/
+dist/
+build/
+.npm/
+.cache/
+*.log
+package-lock.json
+yarn.lock
+
+# -----------------
+# Docker
+# -----------------
+# Ignore local volumes & artifacts
+*.pid
+*.seed
+*.pid.lock
+docker-compose.override.yml
+
+# -----------------
+# IDE / Editors
+# -----------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# -----------------
+# OS
+# -----------------
+.DS_Store
+Thumbs.db
+
+# -----------------
+# Secrets
+# -----------------
+*.env
+.env.local
+.env.development.local
+.env.production.local
+.env.test.local

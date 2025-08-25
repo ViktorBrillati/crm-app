@@ -1,0 +1,31 @@
+# Python cache & compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Local database & logs
+*.db
+*.sqlite3
+*.log
+
+# Environment files (secrets)
+.env
+.env.*
+
+# Git / VCS
+.git
+.gitignore
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
